@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kyronix-runtime"
+version = "1.2.0"
+description = "Official Python Runtime SDK for Kyronix — cloud AI agent orchestration, streaming, KML/JSON tools, and session lifecycle."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kyronix", email = "hello@kyronix.tech" }]
+keywords = ["kyronix", "ai-agents", "runtime", "sdk", "streaming", "kml"]
+dependencies = []
+
+[project.optional-dependencies]
+ws = ["websockets>=12.0"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://kyronix.tech"
+Documentation = "https://kyronix.tech/docs"
+Repository = "https://github.com/kyronixai/runtime-python"
+
+[tool.setuptools.packages.find]
+where = ["src"]
